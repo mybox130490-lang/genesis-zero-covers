@@ -10,5 +10,6 @@
 | III — Эхо исчезнувших звёзд | `covers/chapter-3.jpg` |
 | IV — Орбиты чужих голосов | `covers/chapter-4.jpg` |
 | V — Пробуждение древнейшего | `covers/chapter-5.jpg` |
+| VI — Память незамкнутой Вселенной | `covers/chapter-6.jpg` |
 
 Картинки сгенерированы ChatGPT по сюжету глав.
